@@ -1,0 +1,18 @@
+env/
+__pycache__/
+*.pyc
+
+# Carpetas pesadas / datos de trabajo
+titles/
+titles archived/
+planillas/
+planillas archived/
+entregados/
+
+# Configs locales / secretos
+*.env
+*.log
+
+# Archivos grandes comprimidos
+*.zip
+*.rar
